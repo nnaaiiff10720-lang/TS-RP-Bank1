@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand palette -->
+    <color name="brand_navy">#0B2447</color>
+    <color name="brand_navy_dark">#07172E</color>
+    <color name="brand_blue">#19376D</color>
+    <color name="brand_blue_light">#5B7FCB</color>
+    <color name="brand_gold">#D4AF37</color>
+    <color name="brand_gold_light">#F1D680</color>
+    <color name="brand_white">#FFFFFF</color>
+
+    <color name="surface_light">#F6F8FB</color>
+    <color name="surface_dark">#0A0F1F</color>
+    <color name="on_surface_light">#0B2447</color>
+    <color name="on_surface_dark">#E6EAF5</color>
+
+    <color name="success">#2E7D32</color>
+    <color name="warning">#F9A825</color>
+    <color name="error">#C62828</color>
+</resources>

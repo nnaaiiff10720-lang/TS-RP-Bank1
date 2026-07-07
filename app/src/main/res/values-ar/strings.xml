@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TS-RP Bank</string>
+    <string name="app_tagline">الخدمات المصرفية، بشكل جديد</string>
+
+    <!-- Splash -->
+    <string name="splash_loading">جاري الاتصال الآمن…</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">صباح</string>
+    <string name="greeting_afternoon">ظهر</string>
+    <string name="greeting_evening">مساء</string>
+    <string name="greeting_night">ليل</string>
+
+    <!-- Login -->
+    <string name="login_title">مرحباً بعودتك</string>
+    <string name="login_subtitle">سجّل الدخول للمتابعة إلى حسابك</string>
+    <string name="login_username">اسم المستخدم</string>
+    <string name="login_password">كلمة المرور</string>
+    <string name="login_remember_me">تذكّرني</string>
+    <string name="login_sign_in">تسجيل الدخول</string>
+    <string name="login_biometric">استخدم البصمة</string>
+    <string name="login_forgot_password">نسيت كلمة المرور؟</string>
+    <string name="login_error_invalid">بيانات الدخول غير صحيحة</string>
+    <string name="login_error_empty">الرجاء تعبئة جميع الحقول</string>
+
+    <!-- Forgot Password -->
+    <string name="forgot_title">إعادة تعيين كلمة المرور</string>
+    <string name="forgot_subtitle">أدخل بريدك الإلكتروني أو رقم الجوال المسجّل</string>
+    <string name="forgot_send">إرسال رابط الإعادة</string>
+    <string name="forgot_sent">تم إرسال رابط إعادة التعيين.</string>
+
+    <!-- Home -->
+    <string name="home_greeting">%1$s سعيد</string>
+    <string name="home_balance">الرصيد الإجمالي</string>
+    <string name="home_eye_toggle">إظهار / إخفاء الرصيد</string>
+    <string name="home_cards">بطاقاتك</string>
+    <string name="home_actions">إجراءات سريعة</string>
+    <string name="home_recent">آخر العمليات</string>
+    <string name="home_view_all">عرض الكل</string>
+    <string name="home_quick_transfer">تحويل</string>
+    <string name="home_quick_deposit">إيداع</string>
+    <string name="home_quick_withdraw">سحب</string>
+    <string name="home_quick_pay">دفع الفواتير</string>
+    <string name="home_quick_qr">QR Pay</string>
+    <string name="home_quick_statement">كشف حساب</string>
+
+    <!-- Transfers -->
+    <string name="transfer_title">التحويلات</string>
+    <string name="transfer_tab_internal">بين حساباتك</string>
+    <string name="transfer_tab_beneficiary">لمستفيد</string>
+    <string name="transfer_tab_quick">تحويل سريع</string>
+    <string name="transfer_from">من</string>
+    <string name="transfer_to">إلى</string>
+    <string name="transfer_amount">المبلغ</string>
+    <string name="transfer_note">ملاحظة (اختياري)</string>
+    <string name="transfer_save_beneficiary">حفظ كمستفيد</string>
+    <string name="transfer_confirm">تأكيد التحويل</string>
+    <string name="transfer_success">تم التحويل بنجاح</string>
+    <string name="transfer_select_beneficiary">اختر المستفيد</string>
+
+    <!-- Accounts -->
+    <string name="accounts_title">حساباتي</string>
+    <string name="accounts_current">الحساب الجاري</string>
+    <string name="accounts_savings">الحساب الادخاري</string>
+    <string name="accounts_available_balance">الرصيد المتاح</string>
+    <string name="accounts_iban">رقم الآيبان</string>
+    <string name="accounts_number">رقم الحساب</string>
+    <string name="accounts_view_statement">عرض كشف الحساب</string>
+
+    <!-- Cards -->
+    <string name="cards_title">بطاقاتي</string>
+    <string name="cards_virtual">بطاقة افتراضية</string>
+    <string name="cards_show">إظهار</string>
+    <string name="cards_hide">إخفاء</string>
+    <string name="cards_freeze">تجميد</string>
+    <string name="cards_unfreeze">إلغاء تجميد</string>
+    <string name="cards_change_pin">تغيير الرقم السري</string>
+    <string name="cards_new_pin">الرقم السري الجديد</string>
+    <string name="cards_confirm_pin">تأكيد الرقم السري</string>
+    <string name="cards_pin_updated">تم تحديث الرقم السري</string>
+
+    <!-- Notifications -->
+    <string name="notifications_title">الإشعارات</string>
+    <string name="notifications_empty">لا توجد إشعارات جديدة</string>
+
+    <!-- Profile -->
+    <string name="profile_title">الملف الشخصي</string>
+    <string name="profile_name">الاسم الكامل</string>
+    <string name="profile_account_number">رقم الحساب</string>
+    <string name="profile_email">البريد الإلكتروني</string>
+    <string name="profile_phone">رقم الجوال</string>
+    <string name="profile_change_password">تغيير كلمة المرور</string>
+    <string name="profile_language">اللغة</string>
+    <string name="profile_theme">الثيم</string>
+    <string name="profile_logout">تسجيل الخروج</string>
+    <string name="profile_edit">تعديل</string>
+    <string name="profile_save">حفظ</string>
+    <string name="profile_cancel">إلغاء</string>
+    <string name="profile_pwd_current">كلمة المرور الحالية</string>
+    <string name="profile_pwd_new">كلمة المرور الجديدة</string>
+    <string name="profile_pwd_confirm">تأكيد كلمة المرور</string>
+    <string name="profile_pwd_updated">تم تحديث كلمة المرور</string>
+    <string name="profile_lang_en">English</string>
+    <string name="profile_lang_ar">العربية</string>
+    <string name="profile_theme_system">حسب النظام</string>
+    <string name="profile_theme_light">فاتح</string>
+    <string name="profile_theme_dark">داكن</string>
+
+    <!-- Common -->
+    <string name="common_ok">موافق</string>
+    <string name="common_cancel">إلغاء</string>
+    <string name="common_continue">متابعة</string>
+    <string name="common_back">رجوع</string>
+    <string name="common_next">التالي</string>
+    <string name="common_done">تم</string>
+    <string name="common_yes">نعم</string>
+    <string name="common_no">لا</string>
+    <string name="common_retry">إعادة المحاولة</string>
+    <string name="common_session_expired">انتهت الجلسة. الرجاء تسجيل الدخول مرة أخرى.</string>
+    <string name="common_logout_confirm">هل أنت متأكد من تسجيل الخروج؟</string>
+    <string name="common_required_fields">الرجاء تعبئة جميع الحقول المطلوبة</string>
+
+    <!-- Sample transactions -->
+    <string name="txn_salary">الراتب</string>
+    <string name="txn_grocery">بقالة</string>
+    <string name="txn_transfer_in">تحويل وارد</string>
+    <string name="txn_transfer_out">تحويل صادر</string>
+    <string name="txn_bill_payment">دفع فاتورة</string>
+
+    <!-- Biometric -->
+    <string name="biometric_title">تسجيل الدخول لـ TS-RP Bank</string>
+    <string name="biometric_subtitle">استخدم البصمة لتسجيل الدخول</string>
+    <string name="biometric_cancel">استخدم كلمة المرور</string>
+
+    <!-- Errors -->
+    <string name="error_network">خطأ في الشبكة. حاول مرة أخرى.</string>
+    <string name="error_unknown">حدث خطأ غير متوقع</string>
+
+    <!-- A11y -->
+    <string name="cd_avatar">صورة المستخدم</string>
+    <string name="cd_card">بطاقة</string>
+    <string name="cd_quick_action">إجراء سريع</string>
+    <string name="cd_back">رجوع</string>
+</resources>
